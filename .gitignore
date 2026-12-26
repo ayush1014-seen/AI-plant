@@ -1,0 +1,15 @@
+node_modules
+web/dist
+api/_app.mjs
+.env
+.env.*
+!.env.example
+.vercel
+test-results
+playwright-report
+.DS_Store
+*.log
+evals/images/own/*
+
+.vercel
+.env*

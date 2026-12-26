@@ -1,0 +1,10 @@
+node_modules
+web/dist
+.env
+.env.*
+.git
+evals
+tests
+test-results
+*.md
+!server/prompts/**/*.md
